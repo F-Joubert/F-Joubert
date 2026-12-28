@@ -1,8 +1,8 @@
 <h1 align="center">Hello, I'm Fergus</h1>
 <h3 align="center">Developer @ an Australian NGO<h3></h3>
 
-- Studying Master of Computer Science
-- Keen to continue learning through collaboration and feedback
+- CompSci/ML postgrad
+- Currently working on and interested in machine learning & agentic workflow projects
 
 <!--
 **F-Joubert/F-Joubert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
